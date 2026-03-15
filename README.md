@@ -30,7 +30,7 @@
 1. Клонируйте репозиторий:
 
    ```bash
-   git clone [https://github.com/your-username/iphone-17-silver.git](https://github.com/your-username/iphone-17-silver.git)
+   git clone [https://github.com/n0vv1k/react-app-iphone17-pro-max](https://github.com/n0vv1k/react-app-iphone17-pro-max)
    ```
 
    Установите зависимости:
